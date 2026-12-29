@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PayGuard AI 💳
 
 **An AI-powered payment failure analysis and recovery management system.**
@@ -156,3 +157,6 @@ PayGuard AI is being developed as a local prototype, with a focus on building a 
 ## 📄 License
 
 License to be decided.
+=======
+# PayGuard-AI
+>>>>>>> 797920959f487b71e83292e5de0909f3f37a8d50
