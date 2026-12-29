@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PayGuard AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="top">
+    <div class="brand">PayGuard <span>AI</span></div>
+
+    <div class="top-right">
+      <span id="mode" class="chip">LOCAL MODE</span>
+      <span id="auto" class="chip">Human review only</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats" id="stats"></section>
+
+    <section class="toolbar">
+      <button id="viewPayments" class="btn tab active">
+        Payments
+      </button>
+
+      <button id="viewAudit" class="btn tab">
+        Audit trail
+      </button>
+    </section>
+
+    <!-- CSV upload -->
+    <section class="toolbar">
+      <div>
+        <h3>Import payment dataset</h3>
+
+        <p class="sub">
+          Upload a CSV from any supported payment provider or merchant
+          system. You can map its columns to PayGuard fields.
+          Original columns are preserved.
+        </p>
+
+        <input
+          type="file"
+          id="csvFile"
+          accept=".csv,text/csv"
+        />
+      </div>
+
+      <button id="previewBtn" class="btn" disabled>
+        Preview dataset
+      </button>
+    </section>
+
+    <p id="importStatus" class="sub" role="status"></p>
+
+    <!-- Dataset preview -->
+    <section id="previewSection" hidden>
+      <h3>Dataset preview</h3>
+
+      <p id="previewSummary" class="sub"></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead id="previewHeaders"></thead>
+          <tbody id="previewRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Column mapping -->
+    <section id="mappingSection" hidden>
+      <h3>Map your columns</h3>
+
+      <p class="sub">
+        Match your uploaded columns with PayGuard fields.
+        Required fields must be mapped before importing.
+        Optional fields can be left unmapped.
+      </p>
+
+      <div id="mappingFields"></div>
+
+      <div class="toolbar">
+        <button id="importBtn" class="btn" disabled>
+          Import failed transactions
+        </button>
+      </div>
+    </section>
+
+    <!-- Payments -->
+    <section id="paymentsView">
+      <h3>Payment records</h3>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Payment</th>
+              <th>Amount</th>
+              <th>Failure details</th>
+              <th>Status</th>
+              <th>Review</th>
+            </tr>
+          </thead>
+
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+
+      <p id="empty" class="empty">
+        No payment records yet.
+        Upload and import a CSV dataset to get started.
+      </p>
+    </section>
+
+    <!-- Audit -->
+    <section id="auditView" hidden>
+      <h3>Audit trail</h3>
+      <div id="auditList"></div>
+    </section>
+  </main>
+
+  <!-- Existing modal -->
+  <div class="modal-bg" id="modalBg" hidden>
+    <div class="modal">
+      <button class="x" id="closeModal">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
