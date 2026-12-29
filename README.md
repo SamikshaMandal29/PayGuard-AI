@@ -1,70 +1,64 @@
-<<<<<<< HEAD
 # PayGuard AI 💳
 
-**An AI-powered payment failure analysis and recovery management system.**
+**AI-powered payment failure analysis and recovery management system.**
 
-PayGuard AI is a developer-focused project designed to help understand payment failures, analyse transaction patterns, and recommend appropriate recovery actions through an intelligent analysis workflow.
+PayGuard AI is a full-stack project designed to help analyse payment failures, understand transaction patterns, and recommend appropriate recovery actions.
 
-The project aims to make payment failure management more transparent, actionable, and easier to understand.
+## 🚀 Overview
 
-## 🚀 Project Overview
+Payment failures can occur due to bank declines, authentication problems, network issues, and other transaction-related reasons.
 
-Payment failures can occur for several reasons, including bank declines, network issues, authentication problems, and payment method errors.
+PayGuard AI aims to simplify payment failure management through a centralised dashboard, flexible CSV imports, and AI-assisted diagnosis.
 
-PayGuard AI aims to address this problem by providing a centralised dashboard where users can import transaction datasets, examine payment outcomes, investigate failure reasons, and explore AI-assisted diagnosis.
+The current version is a local prototype using CSV-based transaction data.
 
-The current version is a local prototype that uses CSV-based transaction data.
+## ✨ Features
 
-## ✨ Key Features
+### 1. Payment Dashboard
+- View imported transactions.
+- Examine payment outcomes.
+- Review transaction information.
 
-### 1. Payment Analytics
-- View imported payment transactions.
-- Examine successful and failed payment outcomes.
-- Explore transaction information through a dashboard.
-
-### 2. CSV Data Import
-- Upload transaction datasets in CSV format.
-- Preview dataset contents before importing.
+### 2. Flexible CSV Import
+- Upload CSV transaction datasets.
+- Preview data before importing.
 - Automatically suggest column mappings.
-- Support different dataset column names through flexible mapping.
+- Support different dataset column names.
 
-### 3. AI-Assisted Failure Diagnosis
-- Planned Gemini integration for payment failure analysis.
-- Explain possible reasons behind failed transactions.
-- Generate suggested recovery actions.
-- Provide confidence estimates and reasoning.
+### 3. AI-Assisted Diagnosis
+- Planned Gemini integration.
+- Explain possible payment failure causes.
+- Recommend recovery actions.
+- Provide confidence estimates.
 
-*Live Gemini API integration is not enabled in the current public prototype.*
+**Note:** Live Gemini API integration is not enabled in the current version.
 
 ### 4. Recovery Management
-- Review recommended actions for failed transactions.
+- Review recommended actions.
 - Support controlled recovery workflows.
 - Keep payment-related actions under human review.
 
-*Live payment processing and payment-link creation are disabled.*
+Live payment processing and payment-link creation are disabled.
 
 ## 🛠️ Technology Stack
 
-| Component | Technology |
-|---|---|
-| Backend | Node.js |
-| Server | Express.js |
-| Frontend | HTML, CSS, JavaScript |
-| AI integration design | Google Gemini API |
-| Data handling | CSV |
-| Version Control | Git and GitHub |
+- Node.js
+- Express.js
+- HTML
+- CSS
+- JavaScript
+- CSV data processing
+- Google Gemini API (planned integration)
 
 ## 📁 Project Structure
 
 ```text
 PayGuard-AI/
-│
 ├── public/
 │   ├── index.html
 │   ├── app.js
 │   ├── style.css
 │   └── pay.html
-│
 ├── server/
 │   ├── index.js
 │   ├── import.js
@@ -72,10 +66,6 @@ PayGuard-AI/
 │   ├── agent.js
 │   ├── gemini.js
 │   └── razorpay.js
-│
-├── sample-data/
-│   └── example-payments.csv
-│
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
@@ -85,38 +75,37 @@ PayGuard-AI/
 ## ⚙️ Getting Started
 
 ### Prerequisites
-
 - Node.js
 - npm
 - Git
 
 ### Installation
 
-1. Clone the repository:
+Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/PayGuard-AI.git
+git clone https://github.com/SamikshaMandal29/PayGuard-AI.git
 ```
 
-2. Navigate into the project:
+Navigate into the project:
 
 ```bash
 cd PayGuard-AI
 ```
 
-3. Install dependencies:
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-4. Start the application:
+Start the application:
 
 ```bash
 npm start
 ```
 
-5. Open the application in your browser:
+Open your browser:
 
 ```text
 http://localhost:3000
@@ -126,37 +115,33 @@ http://localhost:3000
 
 PayGuard AI supports CSV-based transaction imports.
 
-The repository will include a sample dataset for demonstration and testing purposes once an appropriately licensed example dataset has been added.
+The current prototype is intended for research and demonstration datasets, not live payment-provider transactions.
 
-The application is currently designed around research and demonstration data rather than live payment-provider transactions.
+A properly licensed sample dataset will be added for testing.
 
-## 🔒 Security and Limitations
+## 🔒 Security
 
-- API keys and environment variables must not be committed to the repository.
+- Environment variables and API keys must not be committed.
 - Local transaction storage is excluded from version control.
-- No live payment collection or payment-link creation is enabled.
-- AI diagnosis depends on a separately configured and authorised AI service.
-- Public research datasets should be used for demonstration and testing.
+- Live payment processing is disabled.
+- AI diagnosis requires an authorised AI service connection.
 
 ## 🗺️ Future Scope
 
-- Advanced payment success and failure analytics.
-- Bank-wise and payment-method-wise failure analysis.
+- Advanced payment analytics.
+- Bank-wise and payment-method-wise analysis.
 - Failure trend visualisation.
-- Gemini-powered AI diagnosis.
-- Pattern detection across transaction datasets.
+- Gemini-powered failure diagnosis.
+- Transaction pattern detection.
 - Explainable recovery recommendations.
-- Improved recovery tracking and reporting.
+- Recovery tracking and reporting.
 
-## 👩‍💻 Project Status
+## 📌 Project Status
 
-**Currently under development.**
+**Under Development**
 
-PayGuard AI is being developed as a local prototype, with a focus on building a reliable foundation for payment failure analysis and AI-assisted recovery management.
+PayGuard AI is an evolving project focused on making payment failure analysis more understandable and actionable.
 
 ## 📄 License
 
 License to be decided.
-=======
-# PayGuard-AI
->>>>>>> 797920959f487b71e83292e5de0909f3f37a8d50
